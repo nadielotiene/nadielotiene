@@ -83,7 +83,7 @@ Currently building out new full-stack projects — check back or see my pinned r
 
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=nadielotiene&hide_border=true" height="165" alt="GitHub streak" />
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=nadielotiene&layout=compact&hide_border=true" height="165" alt="Top languages" />
+<img src="https://github-readme-stats-sable-zeta-19.vercel.app/api/top-langs/?username=nadielotiene&layout=compact&hide_border=true" height="165" alt="Top languages" />
 
 </div>
  
