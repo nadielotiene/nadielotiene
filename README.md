@@ -79,7 +79,7 @@ Currently building out new full-stack projects — check back or see my pinned r
 
 <div align="center">
 
-<img src="https://github-readme-stats-sable-zeta-19.vercel.app/api?username=nadielotiene&show_icons=true" height="165" alt="GitHub stats" />
+<!-- <img src="https://github-readme-stats-sable-zeta-19.vercel.app/api?username=nadielotiene&show_icons=true" height="165" alt="GitHub stats" /> -->
 
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=nadielotiene&hide_border=true" height="165" alt="GitHub streak" />
 
