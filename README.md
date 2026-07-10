@@ -30,6 +30,8 @@
 <td width="50%" valign="top">
 
 **[JobTrackr](https://github.com/nadielotiene/jobtrackr-app)**
+
+![jobtrackr](https://my-portfolio-six-jet-80.vercel.app/images/jobtrackr.webp)
  
 A full-stack job application tracker to organize and monitor every stage of the job search.
  
@@ -41,6 +43,8 @@ A full-stack job application tracker to organize and monitor every stage of the 
 <td width="50%" valign="top">
 
 **[Kenbnb](https://github.com/nadielotiene/kenbnb)**
+
+![kenbnb](https://my-portfolio-six-jet-80.vercel.app/images/kenbnb.webp)
  
 An Airbnb-inspired booking platform with listings, search, and reservation flows.
  
@@ -54,6 +58,8 @@ An Airbnb-inspired booking platform with listings, search, and reservation flows
 <td width="50%" valign="top">
 
 **[Recipe App](https://github.com/nadielotiene/recipe-app-react)**
+
+![recipe app](https://my-portfolio-six-jet-80.vercel.app/images/recipes.webp)
  
 A React app for discovering and browsing recipes with a clean, responsive UI.
  
