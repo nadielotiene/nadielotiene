@@ -91,7 +91,7 @@ Currently building out new full-stack projects — check back or see my pinned r
  
 <div align="center">
 
-📫 Let's connect — [LinkedIn](https://www.linkedin.com/in/kenneth-velazquez-dev/) · [Portfolio](https://my-portfolio-six-jet-80.vercel.app/)
+📫 Let's connect — [LinkedIn](https://www.linkedin.com/in/kenneth-velazquez-dev/) · [Portfolio](https://my-portfolio-six-jet-80.vercel.app/) · [Email](mailto:kenny.arcelay@gmail.com)
  
 </div>
  
