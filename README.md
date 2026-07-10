@@ -37,7 +37,7 @@ A full-stack job application tracker to organize and monitor every stage of the 
  
 [🔗 Live Demo](https://jobtrackr-ebon.vercel.app/login) · [💻 Code](https://github.com/nadielotiene/jobtrackr-app)
  
-`React` `Node.js` `Express`
+`React` `TypeScript` `Express` `Postgres` `Prisma` `Tailwind`
  
 </td>
 <td width="50%" valign="top">
@@ -50,7 +50,7 @@ An Airbnb-inspired booking platform with listings, search, and reservation flows
  
 [🔗 Live Demo](https://kenbnb.vercel.app/) · [💻 Code](https://github.com/nadielotiene/kenbnb)
  
-`React` `Node.js` `Express`
+`React` `Express` `PostgreSQL` `Prisma`
  
 </td>
 </tr>
@@ -65,7 +65,7 @@ A React app for discovering and browsing recipes with a clean, responsive UI.
  
 [🔗 Live Demo](https://recipes-app-wqp6.onrender.com/) · [💻 Code](https://github.com/nadielotiene/recipe-app-react)
  
-`React` `CSS`
+`React` `Express` `SQLite` `CSS`
  
 </td>
 <td width="50%" valign="top">
